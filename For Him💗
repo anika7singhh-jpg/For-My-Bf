@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My BF 💖</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f2;
+            color: #333;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #ff1493;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .gallery img {
+            max-width: 200px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .message {
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 20px auto;
+            max-width: 600px;
+        }
+        button {
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #ff1493;
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy Valentine's Day, My Love! 💕</h1>
+    
+    <!-- Photo Gallery -->
+    <div class="gallery">
+        <img  src=https://ibb.co/W485KfK1 alt="Photo 1">
+        <img src=" alt=https://ibb.co/FkTcVYkQ"Photo 2">
+        <img src="https://ibb.co/LXsy8qMF alt="Photo 3">
+        <img src="https://ibb.co/wFFF67Mw
+    </div>
+    
+    <div class="message">
+        <p>Hey babe, I made this just for you because you're the best thing in my life. Every moment with you is magical. I love you more than words can say! 😘</p>
+        <p>Here's a little playlist for us: <a href="https://open.spotify.com/playlist/4z5whwZPQuMotubMwwlsLB?si=JLQO-vJrQTm6lZW1G-0YBg" target="_blank">Our Songs</a></p>
+    </div>
+    <button onclick="alert('I love you too! ❤️')">Click for a Surprise</button>
+
+    <script>
+        // Simple JS for interactivity
+        function surprise() {
+            alert("You're my everything! 💖");
+        }
+        
+       
+    </script>
+</body>
+</html>
